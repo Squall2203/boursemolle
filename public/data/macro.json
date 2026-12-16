@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T17:38:50.965Z",
+  "generatedAt": "2026-12-16T22:39:09.153Z",
   "cac40": {
     "value": 8012.95,
     "change": -111.07,
@@ -7,9 +7,9 @@
     "label": "CAC 40"
   },
   "sp500": {
-    "value": 6934.73,
-    "change": 41.27,
-    "changePercent": 0.6,
+    "value": 6974.08,
+    "change": 80.62,
+    "changePercent": 1.17,
     "label": "S&P 500"
   },
   "eurusd": {
@@ -19,15 +19,15 @@
     "label": "EUR/USD"
   },
   "brent": {
-    "value": 84.42,
-    "change": 2.64,
-    "changePercent": 3.23,
+    "value": 84.89,
+    "change": 3.11,
+    "changePercent": 3.8,
     "label": "Brent"
   },
   "us10y": {
     "value": 4.89,
-    "change": 0.05,
-    "changePercent": 1.07,
+    "change": 0.06,
+    "changePercent": 1.16,
     "label": "US 10Y"
   },
   "bce": {
@@ -40,13 +40,13 @@
   "eurgbp": {
     "value": 0.84,
     "change": 0,
-    "changePercent": 0,
+    "changePercent": -0.19,
     "label": "EUR/GBP"
   },
   "eursek": {
-    "value": 11.38,
-    "change": 0.05,
-    "changePercent": 0.44,
+    "value": 11.37,
+    "change": 0.03,
+    "changePercent": 0.3,
     "label": "EUR/SEK"
   }
 }
