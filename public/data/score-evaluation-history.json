@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T04:33:35.183Z",
+  "generatedAt": "2026-12-21T17:52:46.799Z",
   "method": "Note reconstituée à chaque date à partir des comptes du dernier exercice supposé publié et des cours de l'époque, puis comparée au rendement des séances suivantes.",
   "publicationLagDays": 120,
   "universes": [
@@ -15,83 +15,83 @@
               "n": 4,
               "icPositive": 4,
               "spreadPositive": 4,
-              "meanIc": 0.192
+              "meanIc": 0.191
             },
             "firstDate": "2023-05-02",
             "lastDate": "2026-05-02",
             "avgNames": 461,
-            "meanIc": 0.182,
+            "meanIc": 0.183,
             "datesIcPositive": 7,
-            "medianSpread": 13.07,
+            "medianSpread": 13.02,
             "datesSpreadPositive": 6,
-            "meanTopExcess": 4.9,
-            "meanBottomExcess": -4.54,
+            "meanTopExcess": 4.55,
+            "meanBottomExcess": -4.33,
             "pillarIc": {
               "valorisation": 0.112,
               "qualite": 0.103,
-              "croissance": 0.107,
+              "croissance": 0.105,
               "sante": 0.07,
               "dividende": 0.059,
               "momentum": 0.13,
-              "quant": 0.184
+              "quant": 0.185
             }
           },
           "dates": [
             {
               "date": "2023-05-02",
               "n": 440,
-              "ic": 0.235,
-              "spread": 15.91,
-              "topExcess": 14.01,
-              "bottomExcess": -6.85
+              "ic": 0.236,
+              "spread": 16.49,
+              "topExcess": 12.06,
+              "bottomExcess": -6.63
             },
             {
               "date": "2023-11-02",
               "n": 464,
-              "ic": 0.194,
-              "spread": 14.62,
+              "ic": 0.196,
+              "spread": 15.04,
               "topExcess": 2.17,
-              "bottomExcess": -5.35
+              "bottomExcess": -5.1
             },
             {
               "date": "2024-05-02",
               "n": 469,
-              "ic": 0.105,
-              "spread": 2.72,
-              "topExcess": 1.23,
-              "bottomExcess": -0.96
+              "ic": 0.107,
+              "spread": 3.16,
+              "topExcess": 1.25,
+              "bottomExcess": -0.72
             },
             {
               "date": "2024-11-02",
               "n": 467,
-              "ic": 0.221,
-              "spread": 13.07,
-              "topExcess": 7.75,
-              "bottomExcess": -4.09
+              "ic": 0.218,
+              "spread": 13.02,
+              "topExcess": 6.67,
+              "bottomExcess": -3.8
             },
             {
               "date": "2025-05-02",
               "n": 467,
-              "ic": 0.051,
-              "spread": -0.69,
-              "topExcess": 2.56,
-              "bottomExcess": -0.81
+              "ic": 0.052,
+              "spread": -1.12,
+              "topExcess": 2.93,
+              "bottomExcess": -1
             },
             {
               "date": "2025-11-02",
               "n": 463,
-              "ic": 0.116,
-              "spread": 6.96,
-              "topExcess": 3.03,
-              "bottomExcess": -3.81
+              "ic": 0.115,
+              "spread": 7.71,
+              "topExcess": 1.75,
+              "bottomExcess": -3.25
             },
             {
               "date": "2026-05-02",
               "n": 455,
               "ic": 0.355,
-              "spread": 21.2,
-              "topExcess": 3.57,
-              "bottomExcess": -9.92
+              "spread": 21.05,
+              "topExcess": 5,
+              "bottomExcess": -9.82
             }
           ]
         },
@@ -110,14 +110,14 @@
             "avgNames": 462,
             "meanIc": 0.192,
             "datesIcPositive": 6,
-            "medianSpread": 15.98,
+            "medianSpread": 16.95,
             "datesSpreadPositive": 6,
-            "meanTopExcess": 8.78,
-            "meanBottomExcess": -6.44,
+            "meanTopExcess": 7.52,
+            "meanBottomExcess": -6.24,
             "pillarIc": {
-              "valorisation": 0.14,
-              "qualite": 0.077,
-              "croissance": 0.056,
+              "valorisation": 0.139,
+              "qualite": 0.078,
+              "croissance": 0.052,
               "sante": 0.052,
               "dividende": 0.036,
               "momentum": 0.167,
@@ -128,50 +128,50 @@
             {
               "date": "2023-05-02",
               "n": 440,
-              "ic": 0.321,
-              "spread": 29.48,
-              "topExcess": 21.2,
-              "bottomExcess": -12.15
+              "ic": 0.323,
+              "spread": 30.95,
+              "topExcess": 18.23,
+              "bottomExcess": -11.91
             },
             {
               "date": "2023-11-02",
               "n": 464,
-              "ic": 0.144,
-              "spread": 18.49,
+              "ic": 0.146,
+              "spread": 19.03,
               "topExcess": 3.07,
-              "bottomExcess": -5.8
+              "bottomExcess": -5.48
             },
             {
               "date": "2024-05-02",
               "n": 469,
-              "ic": 0.18,
-              "spread": 13.46,
-              "topExcess": 3.03,
-              "bottomExcess": -5.15
+              "ic": 0.181,
+              "spread": 14.86,
+              "topExcess": 2.71,
+              "bottomExcess": -5.28
             },
             {
               "date": "2024-11-02",
               "n": 467,
               "ic": 0.139,
-              "spread": 9.68,
-              "topExcess": 11.35,
-              "bottomExcess": -1.69
+              "spread": 10.27,
+              "topExcess": 8.65,
+              "bottomExcess": -1.43
             },
             {
               "date": "2025-05-02",
               "n": 467,
               "ic": 0.082,
-              "spread": 2.88,
-              "topExcess": 3.11,
-              "bottomExcess": -3.26
+              "spread": 2.08,
+              "topExcess": 1.19,
+              "bottomExcess": -3.27
             },
             {
               "date": "2025-11-02",
               "n": 463,
-              "ic": 0.286,
-              "spread": 23.24,
-              "topExcess": 10.93,
-              "bottomExcess": -10.6
+              "ic": 0.283,
+              "spread": 25.45,
+              "topExcess": 11.26,
+              "bottomExcess": -10.06
             }
           ]
         }
@@ -189,25 +189,25 @@
               "n": 4,
               "icPositive": 4,
               "spreadPositive": 3,
-              "meanIc": 0.11
+              "meanIc": 0.107
             },
             "firstDate": "2023-05-02",
             "lastDate": "2026-05-02",
-            "avgNames": 299,
+            "avgNames": 300,
             "meanIc": 0.097,
             "datesIcPositive": 6,
-            "medianSpread": 3.97,
+            "medianSpread": 4.81,
             "datesSpreadPositive": 5,
-            "meanTopExcess": 2.57,
-            "meanBottomExcess": -2.12,
+            "meanTopExcess": 1.76,
+            "meanBottomExcess": -1.86,
             "pillarIc": {
-              "valorisation": 0.064,
+              "valorisation": 0.065,
               "qualite": -0.051,
-              "croissance": 0.055,
+              "croissance": 0.052,
               "sante": 0.05,
-              "dividende": 0.04,
+              "dividende": 0.041,
               "momentum": 0.102,
-              "quant": 0.13
+              "quant": 0.128
             }
           },
           "dates": [
@@ -215,57 +215,57 @@
               "date": "2023-05-02",
               "n": 292,
               "ic": 0.12,
-              "spread": 5.71,
-              "topExcess": 11.85,
-              "bottomExcess": -2.04
+              "spread": 5.31,
+              "topExcess": 9.32,
+              "bottomExcess": -1.44
             },
             {
               "date": "2023-11-02",
               "n": 299,
-              "ic": 0.053,
-              "spread": 3.97,
+              "ic": 0.057,
+              "spread": 4.81,
               "topExcess": -2.98,
-              "bottomExcess": -1.05
+              "bottomExcess": -0.61
             },
             {
               "date": "2024-05-02",
               "n": 302,
-              "ic": 0.075,
-              "spread": 2.9,
-              "topExcess": 1.29,
-              "bottomExcess": -1.26
+              "ic": 0.08,
+              "spread": 3.22,
+              "topExcess": 1.35,
+              "bottomExcess": -1.21
             },
             {
               "date": "2024-11-02",
-              "n": 301,
-              "ic": 0.23,
-              "spread": 10.55,
-              "topExcess": 8.17,
-              "bottomExcess": -4.21
+              "n": 302,
+              "ic": 0.217,
+              "spread": 9.73,
+              "topExcess": 5.12,
+              "bottomExcess": -3.58
             },
             {
               "date": "2025-05-02",
               "n": 301,
               "ic": -0.01,
-              "spread": -4.07,
-              "topExcess": -0.37,
-              "bottomExcess": -0.23
+              "spread": -3.23,
+              "topExcess": 0.2,
+              "bottomExcess": -0.13
             },
             {
               "date": "2025-11-02",
               "n": 301,
-              "ic": 0.036,
-              "spread": -1.67,
-              "topExcess": 0.48,
-              "bottomExcess": -0.39
+              "ic": 0.033,
+              "spread": -1.98,
+              "topExcess": -0.5,
+              "bottomExcess": -0.27
             },
             {
               "date": "2026-05-02",
-              "n": 299,
-              "ic": 0.178,
-              "spread": 9.39,
-              "topExcess": -0.42,
-              "bottomExcess": -5.68
+              "n": 300,
+              "ic": 0.183,
+              "spread": 8.93,
+              "topExcess": -0.16,
+              "bottomExcess": -5.81
             }
           ]
         },
@@ -277,24 +277,24 @@
               "n": 3,
               "icPositive": 3,
               "spreadPositive": 3,
-              "meanIc": 0.14
+              "meanIc": 0.139
             },
             "firstDate": "2023-05-02",
             "lastDate": "2025-11-02",
-            "avgNames": 299,
+            "avgNames": 300,
             "meanIc": 0.086,
             "datesIcPositive": 5,
-            "medianSpread": 5.49,
+            "medianSpread": 4.97,
             "datesSpreadPositive": 5,
-            "meanTopExcess": 3.92,
-            "meanBottomExcess": -2.5,
+            "meanTopExcess": 2.31,
+            "meanBottomExcess": -2.17,
             "pillarIc": {
-              "valorisation": 0.083,
+              "valorisation": 0.082,
               "qualite": -0.119,
               "croissance": 0.036,
-              "sante": 0.055,
-              "dividende": 0.012,
-              "momentum": 0.152,
+              "sante": 0.054,
+              "dividende": 0.014,
+              "momentum": 0.151,
               "quant": 0.165
             }
           },
@@ -302,50 +302,50 @@
             {
               "date": "2023-05-02",
               "n": 292,
-              "ic": 0.143,
-              "spread": 9.27,
-              "topExcess": 17.56,
-              "bottomExcess": -3.01
+              "ic": 0.141,
+              "spread": 8.05,
+              "topExcess": 13.87,
+              "bottomExcess": -2.24
             },
             {
               "date": "2023-11-02",
               "n": 299,
-              "ic": -0.019,
-              "spread": 3.46,
+              "ic": -0.013,
+              "spread": 4.16,
               "topExcess": -3.05,
-              "bottomExcess": 0.58
+              "bottomExcess": 1.14
             },
             {
               "date": "2024-05-02",
               "n": 302,
-              "ic": 0.138,
-              "spread": 12.1,
-              "topExcess": 1.64,
-              "bottomExcess": -4.23
+              "ic": 0.142,
+              "spread": 13.34,
+              "topExcess": 1.28,
+              "bottomExcess": -5.15
             },
             {
               "date": "2024-11-02",
-              "n": 301,
-              "ic": 0.094,
-              "spread": 4.72,
-              "topExcess": 5.77,
-              "bottomExcess": -0.34
+              "n": 302,
+              "ic": 0.091,
+              "spread": 4.81,
+              "topExcess": 0.84,
+              "bottomExcess": 0.19
             },
             {
               "date": "2025-05-02",
               "n": 301,
               "ic": 0.021,
-              "spread": -3.18,
-              "topExcess": -1.62,
-              "bottomExcess": -1.82
+              "spread": -1.55,
+              "topExcess": -4.18,
+              "bottomExcess": -0.95
             },
             {
               "date": "2025-11-02",
               "n": 301,
-              "ic": 0.138,
-              "spread": 6.25,
-              "topExcess": 3.24,
-              "bottomExcess": -6.16
+              "ic": 0.134,
+              "spread": 5.13,
+              "topExcess": 5.1,
+              "bottomExcess": -6
             }
           ]
         }
@@ -363,83 +363,83 @@
               "n": 4,
               "icPositive": 4,
               "spreadPositive": 4,
-              "meanIc": 0.192
+              "meanIc": 0.196
             },
             "firstDate": "2023-05-02",
             "lastDate": "2026-05-02",
-            "avgNames": 161,
-            "meanIc": 0.173,
+            "avgNames": 160,
+            "meanIc": 0.175,
             "datesIcPositive": 7,
-            "medianSpread": 11.97,
+            "medianSpread": 10.31,
             "datesSpreadPositive": 6,
-            "meanTopExcess": 6.06,
-            "meanBottomExcess": -2.84,
+            "meanTopExcess": 7.3,
+            "meanBottomExcess": -2.78,
             "pillarIc": {
-              "valorisation": 0.177,
-              "qualite": 0.153,
+              "valorisation": 0.181,
+              "qualite": 0.155,
               "croissance": 0.093,
-              "sante": 0.072,
-              "dividende": 0.026,
-              "momentum": 0.079,
-              "quant": 0.14
+              "sante": 0.074,
+              "dividende": 0.022,
+              "momentum": 0.078,
+              "quant": 0.145
             }
           },
           "dates": [
             {
               "date": "2023-05-02",
               "n": 147,
-              "ic": 0.296,
-              "spread": 5.92,
+              "ic": 0.294,
+              "spread": 7.42,
               "topExcess": 12.42,
               "bottomExcess": -4.29
             },
             {
               "date": "2023-11-02",
               "n": 165,
-              "ic": 0.207,
-              "spread": 14.53,
+              "ic": 0.206,
+              "spread": 16.36,
               "topExcess": null,
               "bottomExcess": -5.66
             },
             {
               "date": "2024-05-02",
               "n": 166,
-              "ic": 0.039,
+              "ic": 0.036,
               "spread": -5.5,
               "topExcess": -1.1,
-              "bottomExcess": 0.77
+              "bottomExcess": 1.25
             },
             {
               "date": "2024-11-02",
-              "n": 165,
-              "ic": 0.155,
-              "spread": 11.97,
-              "topExcess": 2.69,
-              "bottomExcess": -1.94
+              "n": 164,
+              "ic": 0.164,
+              "spread": 11.77,
+              "topExcess": 8.18,
+              "bottomExcess": -2.1
             },
             {
               "date": "2025-05-02",
-              "n": 165,
-              "ic": 0.065,
-              "spread": 1.5,
-              "topExcess": 11.88,
-              "bottomExcess": -0.22
+              "n": 164,
+              "ic": 0.081,
+              "spread": 2.32,
+              "topExcess": 11.58,
+              "bottomExcess": -0.74
             },
             {
               "date": "2025-11-02",
-              "n": 161,
-              "ic": 0.108,
-              "spread": 14.95,
-              "topExcess": 6.68,
-              "bottomExcess": -2.33
+              "n": 160,
+              "ic": 0.121,
+              "spread": 10.31,
+              "topExcess": 5.4,
+              "bottomExcess": -1.97
             },
             {
               "date": "2026-05-02",
-              "n": 156,
-              "ic": 0.34,
-              "spread": 25.58,
-              "topExcess": 3.77,
-              "bottomExcess": -6.19
+              "n": 155,
+              "ic": 0.324,
+              "spread": 22.77,
+              "topExcess": null,
+              "bottomExcess": -5.94
             }
           ]
         },
@@ -451,74 +451,74 @@
               "n": 3,
               "icPositive": 3,
               "spreadPositive": 3,
-              "meanIc": 0.258
+              "meanIc": 0.262
             },
             "firstDate": "2023-05-02",
             "lastDate": "2025-11-02",
-            "avgNames": 162,
-            "meanIc": 0.187,
+            "avgNames": 161,
+            "meanIc": 0.192,
             "datesIcPositive": 6,
-            "medianSpread": 7.18,
-            "datesSpreadPositive": 5,
-            "meanTopExcess": 17.97,
-            "meanBottomExcess": -3.48,
+            "medianSpread": 8.65,
+            "datesSpreadPositive": 6,
+            "meanTopExcess": 19.98,
+            "meanBottomExcess": -3.65,
             "pillarIc": {
               "valorisation": 0.219,
-              "qualite": 0.152,
+              "qualite": 0.156,
               "croissance": 0.066,
-              "sante": 0.038,
-              "dividende": 0.06,
-              "momentum": 0.091,
-              "quant": 0.14
+              "sante": 0.043,
+              "dividende": 0.053,
+              "momentum": 0.09,
+              "quant": 0.145
             }
           },
           "dates": [
             {
               "date": "2023-05-02",
               "n": 147,
-              "ic": 0.407,
-              "spread": 26.86,
+              "ic": 0.41,
+              "spread": 28.76,
               "topExcess": 20.83,
               "bottomExcess": -9.99
             },
             {
               "date": "2023-11-02",
               "n": 165,
-              "ic": 0.157,
-              "spread": 7.38,
+              "ic": 0.156,
+              "spread": 9.98,
               "topExcess": null,
               "bottomExcess": -5.46
             },
             {
               "date": "2024-05-02",
               "n": 166,
-              "ic": 0.127,
+              "ic": 0.126,
               "spread": 6.98,
               "topExcess": 0.95,
-              "bottomExcess": -1.17
+              "bottomExcess": -0.54
             },
             {
               "date": "2024-11-02",
-              "n": 165,
-              "ic": 0.114,
-              "spread": 1.33,
-              "topExcess": 26.96,
-              "bottomExcess": 0.73
+              "n": 164,
+              "ic": 0.116,
+              "spread": 0.45,
+              "topExcess": 37.84,
+              "bottomExcess": 0.55
             },
             {
               "date": "2025-05-02",
-              "n": 165,
-              "ic": 0.08,
-              "spread": -0.14,
-              "topExcess": 13.43,
-              "bottomExcess": -0.45
+              "n": 164,
+              "ic": 0.095,
+              "spread": 7.31,
+              "topExcess": 15.84,
+              "bottomExcess": -1.95
             },
             {
               "date": "2025-11-02",
-              "n": 161,
-              "ic": 0.239,
-              "spread": 19.12,
-              "topExcess": 27.66,
+              "n": 160,
+              "ic": 0.251,
+              "spread": 14.7,
+              "topExcess": 24.44,
               "bottomExcess": -4.52
             }
           ]
@@ -537,22 +537,22 @@
               "n": 4,
               "icPositive": 4,
               "spreadPositive": 4,
-              "meanIc": 0.125
+              "meanIc": 0.124
             },
             "firstDate": "2023-05-02",
             "lastDate": "2026-05-02",
             "avgNames": 938,
-            "meanIc": 0.12,
+            "meanIc": 0.119,
             "datesIcPositive": 7,
-            "medianSpread": 6.1,
+            "medianSpread": 6.45,
             "datesSpreadPositive": 6,
-            "meanTopExcess": 3.72,
-            "meanBottomExcess": -3.25,
+            "meanTopExcess": 3.33,
+            "meanBottomExcess": -3.19,
             "pillarIc": {
               "valorisation": 0.068,
               "qualite": 0.04,
-              "croissance": 0.105,
-              "sante": 0.065,
+              "croissance": 0.096,
+              "sante": 0.064,
               "dividende": 0.041,
               "momentum": 0.098,
               "quant": 0.101
@@ -562,58 +562,58 @@
             {
               "date": "2023-05-02",
               "n": 790,
-              "ic": 0.098,
-              "spread": 6.1,
-              "topExcess": 8.35,
-              "bottomExcess": -1.32
+              "ic": 0.099,
+              "spread": 6.45,
+              "topExcess": 5.55,
+              "bottomExcess": -1.4
             },
             {
               "date": "2023-11-02",
               "n": 945,
               "ic": 0.151,
-              "spread": 10.61,
+              "spread": 10.96,
               "topExcess": 6.12,
-              "bottomExcess": -3.78
+              "bottomExcess": -3.65
             },
             {
               "date": "2024-05-02",
               "n": 969,
-              "ic": 0.11,
-              "spread": 5.9,
-              "topExcess": 0.58,
-              "bottomExcess": -2.87
+              "ic": 0.109,
+              "spread": 4.69,
+              "topExcess": 0.91,
+              "bottomExcess": -2.74
             },
             {
               "date": "2024-11-02",
               "n": 969,
-              "ic": 0.182,
-              "spread": 10.13,
-              "topExcess": 7.87,
-              "bottomExcess": -3.5
+              "ic": 0.175,
+              "spread": 10.32,
+              "topExcess": 6.66,
+              "bottomExcess": -3.31
             },
             {
               "date": "2025-05-02",
               "n": 971,
-              "ic": 0.016,
-              "spread": -3.3,
-              "topExcess": -0.45,
-              "bottomExcess": -0.01
+              "ic": 0.017,
+              "spread": -2.05,
+              "topExcess": 1,
+              "bottomExcess": -0.33
             },
             {
               "date": "2025-11-02",
               "n": 966,
-              "ic": 0.07,
-              "spread": 5.14,
-              "topExcess": 2.51,
-              "bottomExcess": -3.51
+              "ic": 0.069,
+              "spread": 5.78,
+              "topExcess": 1.23,
+              "bottomExcess": -3.21
             },
             {
               "date": "2026-05-02",
               "n": 957,
-              "ic": 0.211,
-              "spread": 13.51,
-              "topExcess": 1.04,
-              "bottomExcess": -7.76
+              "ic": 0.21,
+              "spread": 13.96,
+              "topExcess": 1.83,
+              "bottomExcess": -7.69
             }
           ]
         },
@@ -625,22 +625,22 @@
               "n": 3,
               "icPositive": 3,
               "spreadPositive": 3,
-              "meanIc": 0.158
+              "meanIc": 0.157
             },
             "firstDate": "2023-05-02",
             "lastDate": "2025-11-02",
             "avgNames": 935,
             "meanIc": 0.108,
             "datesIcPositive": 5,
-            "medianSpread": 12.22,
+            "medianSpread": 11.72,
             "datesSpreadPositive": 5,
-            "meanTopExcess": 5.79,
-            "meanBottomExcess": -3.69,
+            "meanTopExcess": 4.98,
+            "meanBottomExcess": -3.57,
             "pillarIc": {
-              "valorisation": 0.083,
-              "qualite": 0.009,
-              "croissance": 0.039,
-              "sante": 0.056,
+              "valorisation": 0.084,
+              "qualite": 0.011,
+              "croissance": 0.03,
+              "sante": 0.055,
               "dividende": 0.025,
               "momentum": 0.114,
               "quant": 0.109
@@ -650,50 +650,50 @@
             {
               "date": "2023-05-02",
               "n": 790,
-              "ic": 0.167,
-              "spread": 16.57,
-              "topExcess": 15.18,
-              "bottomExcess": -4.02
+              "ic": 0.168,
+              "spread": 17.81,
+              "topExcess": 10.68,
+              "bottomExcess": -3.92
             },
             {
               "date": "2023-11-02",
               "n": 945,
-              "ic": 0.099,
-              "spread": 10.78,
+              "ic": 0.101,
+              "spread": 10.46,
               "topExcess": 3.33,
-              "bottomExcess": -4
+              "bottomExcess": -3.85
             },
             {
               "date": "2024-05-02",
               "n": 969,
-              "ic": 0.172,
-              "spread": 15.08,
-              "topExcess": 5.67,
-              "bottomExcess": -6.69
+              "ic": 0.168,
+              "spread": 12.97,
+              "topExcess": 5.48,
+              "bottomExcess": -6.67
             },
             {
               "date": "2024-11-02",
               "n": 969,
-              "ic": 0.088,
-              "spread": 3.09,
-              "topExcess": 9.57,
-              "bottomExcess": -0.37
+              "ic": 0.083,
+              "spread": 3.61,
+              "topExcess": 8,
+              "bottomExcess": -0.27
             },
             {
               "date": "2025-05-02",
               "n": 971,
-              "ic": -0.013,
-              "spread": -6.7,
-              "topExcess": -4.32,
-              "bottomExcess": 1.66
+              "ic": -0.009,
+              "spread": -4.95,
+              "topExcess": -2.34,
+              "bottomExcess": 1.28
             },
             {
               "date": "2025-11-02",
               "n": 966,
-              "ic": 0.136,
-              "spread": 13.66,
-              "topExcess": 5.33,
-              "bottomExcess": -8.72
+              "ic": 0.135,
+              "spread": 14.82,
+              "topExcess": 4.71,
+              "bottomExcess": -8.01
             }
           ]
         }
