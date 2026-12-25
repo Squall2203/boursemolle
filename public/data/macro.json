@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T20:37:04.140Z",
+  "generatedAt": "2026-12-25T14:23:29.329Z",
   "cac40": {
     "value": 8382.2,
     "change": 26.52,
@@ -15,7 +15,7 @@
   "eurusd": {
     "value": 1.07,
     "change": 0,
-    "changePercent": 0.25,
+    "changePercent": 0.15,
     "label": "EUR/USD"
   },
   "brent": {
@@ -40,13 +40,13 @@
   "eurgbp": {
     "value": 0.84,
     "change": 0,
-    "changePercent": 0.03,
+    "changePercent": -0.1,
     "label": "EUR/GBP"
   },
   "eursek": {
     "value": 11.23,
     "change": 0,
-    "changePercent": -0.03,
+    "changePercent": 0.04,
     "label": "EUR/SEK"
   }
 }
